@@ -1,0 +1,253 @@
+<style>
+.lx-highlight { position: relative; border-radius:3px; padding:1px 2px;}
+.lx-highlight .lx-tooltip {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  background: #333;
+  color: #fff;
+  text-align: left;
+  border-radius: 4px;
+  padding: 6px 8px;
+  position: absolute;
+  z-index: 1000;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  max-width: 240px;
+  white-space: normal;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.lx-highlight:hover .lx-tooltip { visibility: visible; opacity:1; }
+.lx-animated-wrapper { max-width: 100%; font-family: Arial, sans-serif; }
+.lx-controls {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 8px;
+  padding: 12px; margin-bottom: 16px;
+}
+.lx-button-row {
+  display: flex; justify-content: center; gap: 8px; margin-bottom: 12px;
+}
+.lx-control-btn {
+  background: #4285f4; color: white; border: none; border-radius: 4px;
+  padding: 8px 16px; cursor: pointer; font-size: 13px; font-weight: 500;
+  transition: background-color 0.2s;
+}
+.lx-control-btn:hover { background: #3367d6; }
+.lx-progress-container {
+  margin-bottom: 8px;
+}
+.lx-progress-slider {
+  width: 100%; margin: 0; appearance: none; height: 6px;
+  background: #ddd; border-radius: 3px; outline: none;
+}
+.lx-progress-slider::-webkit-slider-thumb {
+  appearance: none; width: 18px; height: 18px; background: #4285f4;
+  border-radius: 50%; cursor: pointer;
+}
+.lx-progress-slider::-moz-range-thumb {
+  width: 18px; height: 18px; background: #4285f4; border-radius: 50%;
+  cursor: pointer; border: none;
+}
+.lx-status-text {
+  text-align: center; font-size: 12px; color: #666; margin-top: 4px;
+}
+.lx-text-window {
+  font-family: monospace; white-space: pre-wrap; border: 1px solid #90caf9;
+  padding: 12px; max-height: 260px; overflow-y: auto; margin-bottom: 12px;
+  line-height: 1.6;
+}
+.lx-attributes-panel {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 6px;
+  padding: 8px 10px; margin-top: 8px; font-size: 13px;
+}
+.lx-current-highlight {
+  border-bottom: 4px solid #ff4444;
+  font-weight: bold;
+  animation: lx-pulse 1s ease-in-out;
+}
+@keyframes lx-pulse {
+  0% { text-decoration-color: #ff4444; }
+  50% { text-decoration-color: #ff0000; }
+  100% { text-decoration-color: #ff4444; }
+}
+.lx-legend {
+  font-size: 12px; margin-bottom: 8px;
+  padding-bottom: 8px; border-bottom: 1px solid #e0e0e0;
+}
+.lx-label {
+  display: inline-block;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  color: #000;
+}
+.lx-attr-key {
+  font-weight: 600;
+  color: #1565c0;
+  letter-spacing: 0.3px;
+}
+.lx-attr-value {
+  font-weight: 400;
+  opacity: 0.85;
+  letter-spacing: 0.2px;
+}
+
+/* Add optimizations with larger fonts and better readability for GIFs */
+.lx-gif-optimized .lx-text-window { font-size: 16px; line-height: 1.8; }
+.lx-gif-optimized .lx-attributes-panel { font-size: 15px; }
+.lx-gif-optimized .lx-current-highlight { text-decoration-thickness: 4px; }
+</style>
+    <div class="lx-animated-wrapper lx-gif-optimized">
+      <div class="lx-attributes-panel">
+        <div class="lx-legend">Highlights Legend: <span class="lx-label" style="background-color:#D2E3FC;">article_sentiment</span> <span class="lx-label" style="background-color:#C8E6C9;">company</span> <span class="lx-label" style="background-color:#FEF0C3;">news_event</span></div>
+        <div id="attributesContainer"></div>
+      </div>
+      <div class="lx-text-window" id="textWindow">
+
+theverge.com
+<span class="lx-highlight lx-current-highlight" data-idx="0" style="background-color:#C8E6C9;">Google</span> Pixel 10 launch event: the 8 biggest announcements
+Emma Roth
+
+Google has just <span class="lx-highlight" data-idx="1" style="background-color:#FEF0C3;">announced a bunch of shiny new devices</span> to look at and AI features to yell about. As part of its Made by Google event, the company revealed an upgraded Pixel 10 lineup, a bubblier smartwatch with a brighter screen, and a ton of AI updates that extend across all of its new devices.
+
+Here’s everything that was announced at the Made by Google 2025 event.
+
+Google Pixel 10 Pro Fold halfway unfolded
+
+Just like the slew of leaks predicted, Google’s Pixel 10 Pro Fold comes with an IP68 rating, making it the first foldable that’s dust-tight and protected against continuous submersion in water. Google also <span class="lx-highlight" data-idx="2" style="background-color:#D2E3FC;">shrunk</span> the bezels on the outside of the device, allowing for a slightly larger 6.4-inch cover display. The inner screen remains the same at 8 inches.
+
+The 10 Pro Fold comes equipped with the company’s upgraded Tensor G5 processor, its first made with TSMC instead of <span class="lx-highlight" data-idx="3" style="background-color:#C8E6C9;">Samsung</span>. It also offers support for Qi2 wireless charging speeds of up to 15W, which I’ll go over in more detail later on.
+
+The 10 Pro Fold starts at $1,799 and is available in silver and green. The new device will be available in stores a bit later than usual, on October 9th.
+
+<span class="lx-highlight" data-idx="4" style="background-color:#C8E6C9;">Google</span> Pixel 10 Pro and 10 Pro XL
+
+The new Pixel 10 Pro and the larger XL variant haven’t changed much. They both look almost identical to their predecessors and come with the same 6.3-inch and 6.8-inch display sizes, along with an <span class="lx-highlight" data-idx="5" style="background-color:#D2E3FC;">unchanged</span> 16GB of RAM.
+
+The major difference is that the 10 Pro and 10 Pro XL come with a Tensor G5 chip and support for Qi2 wireless charging — though only the 10 Pro XL supports Qi 2.2-certified speeds of up to 25W (the smaller 10 Pro is stuck at 15W). Google also <span class="lx-highlight" data-idx="6" style="background-color:#FEF0C3;">removed the 128GB 10 Pro XL</span>, leaving you with the options of 256GB, 512GB, or 1TB storage.
+
+The 10 Pro starts at $999, while the 10 Pro XL has a slightly higher starting price of $1,119 because <span class="lx-highlight" data-idx="7" style="background-color:#C8E6C9;">Google</span> skipped the 128GB storage variant. Both phones are available for preorder today, with in-store availability starting on August 28th. They’re available in silver, green, white, and black.
+
+Google <span class="lx-highlight" data-idx="8" style="background-color:#FEF0C3;">adds a third camera</span> to the base Pixel 10
+
+Google Pixel 10 in front of green foliage
+
+For the first time, the base Pixel phone is getting a three-camera setup, just like its more premium sibling. The new cameras aren’t as good as the ones on the Pro-level models, as the Pixel 10 uses a smaller 48-megapixel main camera, a 13MP ultrawide sensor, and a 10.8MP telephoto lens. Those first two are actually downgrades compared to the Pixel 9.
+
+Other key <span class="lx-highlight" data-idx="9" style="background-color:#D2E3FC;">upgrades</span> include support for Qi2 wireless charging speeds of up to 15W, the Tensor G5 chip, a slightly larger battery, and a higher peak brightness of up to 3,000 nits. The Pixel 10 starts at $799 and will be available for preorder before hitting store shelves on August 28th. It comes in indigo, light blue, bright green, and black.
+
+<span class="lx-highlight" data-idx="10" style="background-color:#C8E6C9;">Google</span> Pixel 10 Pro <span class="lx-highlight" data-idx="11" style="background-color:#D2E3FC;">shown</span> in hand with ring Pixelsnap stand
+
+With the entire Pixel 10 lineup featuring wireless charging, Google has designed a bunch of new “Pixelsnap” accessories that support Qi2 magnetic charging. That includes a set of Qi2-compatible cases priced at $49.99, which match the colors of Google’s newest phones, along with a $39.99 wireless charging puck and a $69.99 Pixelsnap charger that doubles as a stand.
+
+Additionally, Google revealed a $29.99 ring-style accessory that snaps to the back of your device, allowing you to use it as a way to prop up your phone. Google is launching a new dual-port 67W fast charger, as well.
+
+Google Pixel Watch 4 shown on charger
+
+On top of its phone lineup, Google also <span class="lx-highlight" data-idx="12" style="background-color:#FEF0C3;">took the wraps off its Pixel Watch 4</span>. The new smartwatch comes with a bunch of notable upgrades, including a “domed” display that allows for 10 percent more visible screen space and 16 percent smaller bezels. The display’s brightness got a boost, too, with a 50 percent <span class="lx-highlight" data-idx="13" style="background-color:#D2E3FC;">increase</span> to 3,000 nits.
+
+<span class="lx-highlight" data-idx="14" style="background-color:#C8E6C9;"><span class="lx-highlight" data-idx="15" style="background-color:#C8E6C9;">Google</span></span> says the Watch 4 has a 25 percent longer battery life, allowing for 30 hours of use on the 41mm model and 40 hours on the 45mm version. The device starts at $349 for the 41mm Wi-Fi model and $449 for LTE, while the 45mm version starts at $399 for Wi-Fi-only and $499 with LTE. It will be available on October 9th.
+
+Google Pixel Buds 2A shown in case
+
+Google’s budget-friendly Pixel Buds 2A <span class="lx-highlight" data-idx="16" style="background-color:#FEF0C3;">cost $129.99</span>, making them $30 more expensive than their predecessors. But the price increase comes with a number of upgrades, including Google’s Tensor A1 chip, a replaceable charging case battery, active noise cancellation, and support for Gemini AI.
+
+The earbuds also offer transparency mode, which lets you hear the environment around you, along with AI-powered wind and background noise reductions during calls. The Buds 2A also offer seven hours of battery life with ANC turned on (or 10 hours when turned off).
+
+The Buds 2A will be available in stores in black and purple on October 9th.
+
+A hands-on photo of <span class="lx-highlight" data-idx="17" style="background-color:#C8E6C9;">Google</span>’s Pixel Buds Pro 2 earbuds.
+
+Even though Google set its focus on its latest and greatest devices, it didn’t forget about the Pixel Buds Pro 2 it released last year. These earbuds are getting a <span class="lx-highlight" data-idx="18" style="background-color:#D2E3FC;">decent-sized</span> <span class="lx-highlight" data-idx="19" style="background-color:#FEF0C3;">update coming in September</span> that will add Adaptive Audio, a new feature that automatically adjusts sounds to how loud your environment is, as well as Noise Protection, which will dampen sudden loud noises to help protect your hearing.
+
+Other features on the way include the ability to nod or shake your head to answer or decline phone calls and respond to texts. They will also get a <span class="lx-highlight" data-idx="20" style="background-color:#D2E3FC;">new</span> feature that reduces background noise when using Gemini Live. Oh, and they come in a new silver color, as well.
+
+<span class="lx-highlight" data-idx="21" style="background-color:#C8E6C9;"><span class="lx-highlight" data-idx="22" style="background-color:#C8E6C9;">Google</span></span> Pixel 10 Pro showing Magic Cue feature
+
+Every device that Google showed today <span class="lx-highlight" data-idx="23" style="background-color:#FEF0C3;">comes with some degree of AI</span>, with its phones getting the vast majority of new features. That includes a new Magic Cue tool that can make proactive suggestions based on what you’re doing on your phone, such as surfacing an Airbnb listing if your friend asks for the address.
+
+Google also put AI directly into the Pixel 10 Pro and 10 Pro XL’s cameras, allowing it to use the technology to refine the detail of zoomed-in photos. Pixel phones even offer an AI Camera Coach to help you improve your shots, as well as new AI journaling and translator apps. Meanwhile, on the Pixel Watch 4, Google added a new AI-powered health coach.
+
+      </div>
+      <div class="lx-controls">
+        <div class="lx-button-row">
+          <button class="lx-control-btn" onclick="playPause()">▶️ Play</button>
+          <button class="lx-control-btn" onclick="prevExtraction()">⏮ Previous</button>
+          <button class="lx-control-btn" onclick="nextExtraction()">⏭ Next</button>
+        </div>
+        <div class="lx-progress-container">
+          <input type="range" id="progressSlider" class="lx-progress-slider"
+                 min="0" max="23" value="0"
+                 onchange="jumpToExtraction(this.value)">
+        </div>
+        <div class="lx-status-text">
+          Entity <span id="entityInfo">1/24</span> |
+          Pos <span id="posInfo">[14-20]</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function() {
+        const extractions = [{"index": 0, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 14, "endPos": 20, "beforeText": "\ntheverge.com\n", "extractionText": "Google", "afterText": " Pixel 10 launch event: the 8 biggest announcements\nEmma Roth\n\nGoogle has just announced a bunch of shiny new devices to look at and AI features to ye", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Tensor G5</span>}</div>"}, {"index": 1, "class": "news_event", "text": "announced a bunch of shiny new devices", "color": "#FEF0C3", "startPos": 99, "endPos": 137, "beforeText": "\ntheverge.com\nGoogle Pixel 10 launch event: the 8 biggest announcements\nEmma Roth\n\nGoogle has just ", "extractionText": "announced a bunch of shiny new devices", "afterText": " to look at and AI features to yell about. As part of its Made by Google event, the company revealed an upgraded Pixel 10 lineup, a bubblier smartwatc", "attributesHtml": "<div><strong>class:</strong> news_event</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">news_type</span>: <span class=\"lx-attr-value\">product_launch</span>, <span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Pixel 10 Pro Fold</span>, <span class=\"lx-attr-key\">parties</span>: <span class=\"lx-attr-value\">Google</span>}</div>"}, {"index": 2, "class": "article_sentiment", "text": "shrunk", "color": "#D2E3FC", "startPos": 702, "endPos": 708, "beforeText": " Pro Fold comes with an IP68 rating, making it the first foldable that\u2019s dust-tight and protected against continuous submersion in water. Google also ", "extractionText": "shrunk", "afterText": " the bezels on the outside of the device, allowing for a slightly larger 6.4-inch cover display. The inner screen remains the same at 8 inches.\n\nThe 1", "attributesHtml": "<div><strong>class:</strong> article_sentiment</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">label</span>: <span class=\"lx-attr-value\">mixed</span>, <span class=\"lx-attr-key\">basis_span</span>: <span class=\"lx-attr-value\">shrunk the bezels</span>}</div>"}, {"index": 3, "class": "company", "text": "Samsung", "color": "#C8E6C9", "startPos": 969, "endPos": 976, "beforeText": "en remains the same at 8 inches.\n\nThe 10 Pro Fold comes equipped with the company\u2019s upgraded Tensor G5 processor, its first made with TSMC instead of ", "extractionText": "Samsung", "afterText": ". It also offers support for Qi2 wireless charging speeds of up to 15W, which I\u2019ll go over in more detail later on.\n\nThe 10 Pro Fold starts at $1,799 ", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">role</span>: <span class=\"lx-attr-value\">supplier</span>}</div>"}, {"index": 4, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 1248, "endPos": 1254, "beforeText": "0 Pro Fold starts at $1,799 and is available in silver and green. The new device will be available in stores a bit later than usual, on October 9th.\n\n", "extractionText": "Google", "afterText": " Pixel 10 Pro and 10 Pro XL\n\nThe new Pixel 10 Pro and the larger XL variant haven\u2019t changed much. They both look almost identical to their predecessor", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Tensor G5</span>}</div>"}, {"index": 5, "class": "article_sentiment", "text": "unchanged", "color": "#D2E3FC", "startPos": 1480, "endPos": 1489, "beforeText": "haven\u2019t changed much. They both look almost identical to their predecessors and come with the same 6.3-inch and 6.8-inch display sizes, along with an ", "extractionText": "unchanged", "afterText": " 16GB of RAM.\n\nThe major difference is that the 10 Pro and 10 Pro XL come with a Tensor G5 chip and support for Qi2 wireless charging \u2014 though only th", "attributesHtml": "<div><strong>class:</strong> article_sentiment</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">label</span>: <span class=\"lx-attr-value\">neutral</span>, <span class=\"lx-attr-key\">basis_span</span>: <span class=\"lx-attr-value\">They both look almost identical to their predecessors and come with the same 6.3-inch and 6.8-inch display sizes, along with an unchanged 16GB of RAM</span>}</div>"}, {"index": 6, "class": "news_event", "text": "removed the 128GB 10 Pro XL", "color": "#FEF0C3", "startPos": 1747, "endPos": 1774, "beforeText": "for Qi2 wireless charging \u2014 though only the 10 Pro XL supports Qi 2.2-certified speeds of up to 25W (the smaller 10 Pro is stuck at 15W). Google also ", "extractionText": "removed the 128GB 10 Pro XL", "afterText": ", leaving you with the options of 256GB, 512GB, or 1TB storage.\n\nThe 10 Pro starts at $999, while the 10 Pro XL has a slightly higher starting price o", "attributesHtml": "<div><strong>class:</strong> news_event</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">news_type</span>: <span class=\"lx-attr-value\">other</span>, <span class=\"lx-attr-key\">amount</span>: <span class=\"lx-attr-value\">128GB</span>, <span class=\"lx-attr-key\">parties</span>: <span class=\"lx-attr-value\">Google</span>}</div>"}, {"index": 7, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 1941, "endPos": 1947, "beforeText": "h the options of 256GB, 512GB, or 1TB storage.\n\nThe 10 Pro starts at $999, while the 10 Pro XL has a slightly higher starting price of $1,119 because ", "extractionText": "Google", "afterText": " skipped the 128GB storage variant. Both phones are available for preorder today, with in-store availability starting on August 28th. They\u2019re availabl", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Tensor G5</span>}</div>"}, {"index": 8, "class": "news_event", "text": "adds a third camera", "color": "#FEF0C3", "startPos": 2143, "endPos": 2162, "beforeText": "s are available for preorder today, with in-store availability starting on August 28th. They\u2019re available in silver, green, white, and black.\n\nGoogle ", "extractionText": "adds a third camera", "afterText": " to the base Pixel 10\n\nGoogle Pixel 10 in front of green foliage\n\nFor the first time, the base Pixel phone is getting a three-camera setup, just like ", "attributesHtml": "<div><strong>class:</strong> news_event</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">news_type</span>: <span class=\"lx-attr-value\">product_launch</span>, <span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Pixel 10</span>}</div>"}, {"index": 9, "class": "article_sentiment", "text": "upgrades", "color": "#D2E3FC", "startPos": 2593, "endPos": 2601, "beforeText": "apixel main camera, a 13MP ultrawide sensor, and a 10.8MP telephoto lens. Those first two are actually downgrades compared to the Pixel 9.\n\nOther key ", "extractionText": "upgrades", "afterText": " include support for Qi2 wireless charging speeds of up to 15W, the Tensor G5 chip, a slightly larger battery, and a higher peak brightness of up to 3", "attributesHtml": "<div><strong>class:</strong> article_sentiment</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">label</span>: <span class=\"lx-attr-value\">positive</span>, <span class=\"lx-attr-key\">basis_span</span>: <span class=\"lx-attr-value\">upgrades</span>}</div>"}, {"index": 10, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 2928, "endPos": 2934, "beforeText": "rts at $799 and will be available for preorder before hitting store shelves on August 28th. It comes in indigo, light blue, bright green, and black.\n\n", "extractionText": "Google", "afterText": " Pixel 10 Pro shown in hand with ring Pixelsnap stand\n\nWith the entire Pixel 10 lineup featuring wireless charging, Google has designed a bunch of new", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {}</div>"}, {"index": 11, "class": "article_sentiment", "text": "shown", "color": "#D2E3FC", "startPos": 2948, "endPos": 2953, "beforeText": " be available for preorder before hitting store shelves on August 28th. It comes in indigo, light blue, bright green, and black.\n\nGoogle Pixel 10 Pro ", "extractionText": "shown", "afterText": " in hand with ring Pixelsnap stand\n\nWith the entire Pixel 10 lineup featuring wireless charging, Google has designed a bunch of new \u201cPixelsnap\u201d access", "attributesHtml": "<div><strong>class:</strong> article_sentiment</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">label</span>: <span class=\"lx-attr-value\">neutral</span>, <span class=\"lx-attr-key\">basis_span</span>: <span class=\"lx-attr-value\">Google Pixel Watch 4 shown on charger</span>}</div>"}, {"index": 12, "class": "news_event", "text": "took the wraps off its Pixel Watch 4", "color": "#FEF0C3", "startPos": 3654, "endPos": 3690, "beforeText": "phone. Google is launching a new dual-port 67W fast charger, as well.\n\nGoogle Pixel Watch 4 shown on charger\n\nOn top of its phone lineup, Google also ", "extractionText": "took the wraps off its Pixel Watch 4", "afterText": ". The new smartwatch comes with a bunch of notable upgrades, including a \u201cdomed\u201d display that allows for 10 percent more visible screen space and 16 p", "attributesHtml": "<div><strong>class:</strong> news_event</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">news_type</span>: <span class=\"lx-attr-value\">product_launch</span>, <span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Pixel Watch 4</span>}</div>"}, {"index": 13, "class": "article_sentiment", "text": "increase", "color": "#D2E3FC", "startPos": 3924, "endPos": 3932, "beforeText": "play that allows for 10 percent more visible screen space and 16 percent smaller bezels. The display\u2019s brightness got a boost, too, with a 50 percent ", "extractionText": "increase", "afterText": " to 3,000 nits.\n\nGoogle says the Watch 4 has a 25 percent longer battery life, allowing for 30 hours of use on the 41mm model and 40 hours on the 45mm", "attributesHtml": "<div><strong>class:</strong> article_sentiment</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">label</span>: <span class=\"lx-attr-value\">mixed</span>, <span class=\"lx-attr-key\">basis_span</span>: <span class=\"lx-attr-value\">But the price increase comes with a number of upgrades</span>}</div>"}, {"index": 14, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 3949, "endPos": 3955, "beforeText": "ercent more visible screen space and 16 percent smaller bezels. The display\u2019s brightness got a boost, too, with a 50 percent increase to 3,000 nits.\n\n", "extractionText": "Google", "afterText": " says the Watch 4 has a 25 percent longer battery life, allowing for 30 hours of use on the 41mm model and 40 hours on the 45mm version. The device st", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Gemini AI</span>}</div>"}, {"index": 15, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 3949, "endPos": 3955, "beforeText": "ercent more visible screen space and 16 percent smaller bezels. The display\u2019s brightness got a boost, too, with a 50 percent increase to 3,000 nits.\n\n", "extractionText": "Google", "afterText": " says the Watch 4 has a 25 percent longer battery life, allowing for 30 hours of use on the 41mm model and 40 hours on the 45mm version. The device st", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Tensor A1</span>}</div>"}, {"index": 16, "class": "news_event", "text": "cost $129.99", "color": "#FEF0C3", "startPos": 4346, "endPos": 4358, "beforeText": "99 for Wi-Fi-only and $499 with LTE. It will be available on October 9th.\n\nGoogle Pixel Buds 2A shown in case\n\nGoogle\u2019s budget-friendly Pixel Buds 2A ", "extractionText": "cost $129.99", "afterText": ", making them $30 more expensive than their predecessors. But the price increase comes with a number of upgrades, including Google\u2019s Tensor A1 chip, a", "attributesHtml": "<div><strong>class:</strong> news_event</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">news_type</span>: <span class=\"lx-attr-value\">financials</span>, <span class=\"lx-attr-key\">amount</span>: <span class=\"lx-attr-value\">$129.99</span>, <span class=\"lx-attr-key\">parties</span>: <span class=\"lx-attr-value\">Google</span>}</div>"}, {"index": 17, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 4961, "endPos": 4967, "beforeText": "e with ANC turned on (or 10 hours when turned off).\n\nThe Buds 2A will be available in stores in black and purple on October 9th.\n\nA hands-on photo of ", "extractionText": "Google", "afterText": "\u2019s Pixel Buds Pro 2 earbuds.\n\nEven though Google set its focus on its latest and greatest devices, it didn\u2019t forget about the Pixel Buds Pro 2 it rele", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Pixel Buds Pro 2</span>}</div>"}, {"index": 18, "class": "article_sentiment", "text": "decent-sized", "color": "#D2E3FC", "startPos": 5161, "endPos": 5173, "beforeText": "ogle set its focus on its latest and greatest devices, it didn\u2019t forget about the Pixel Buds Pro 2 it released last year. These earbuds are getting a ", "extractionText": "decent-sized", "afterText": " update coming in September that will add Adaptive Audio, a new feature that automatically adjusts sounds to how loud your environment is, as well as ", "attributesHtml": "<div><strong>class:</strong> article_sentiment</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">label</span>: <span class=\"lx-attr-value\">mixed</span>, <span class=\"lx-attr-key\">basis_span</span>: <span class=\"lx-attr-value\">These earbuds are getting a decent-sized update coming in September</span>}</div>"}, {"index": 19, "class": "news_event", "text": "update coming in September", "color": "#FEF0C3", "startPos": 5174, "endPos": 5200, "beforeText": "focus on its latest and greatest devices, it didn\u2019t forget about the Pixel Buds Pro 2 it released last year. These earbuds are getting a decent-sized ", "extractionText": "update coming in September", "afterText": " that will add Adaptive Audio, a new feature that automatically adjusts sounds to how loud your environment is, as well as Noise Protection, which wil", "attributesHtml": "<div><strong>class:</strong> news_event</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">news_type</span>: <span class=\"lx-attr-value\">product_launch</span>, <span class=\"lx-attr-key\">date_marker</span>: <span class=\"lx-attr-value\">in September</span>, <span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Adaptive Audio, Noise Protection</span>}</div>"}, {"index": 20, "class": "article_sentiment", "text": "new features", "color": "#D2E3FC", "startPos": 5557, "endPos": 5560, "beforeText": "\n\nOther features on the way include the ability to nod or shake your head to answer or decline phone calls and respond to texts. They will also get a ", "extractionText": "new", "afterText": " feature that reduces background noise when using Gemini Live. Oh, and they come in a new silver color, as well.\n\nGoogle Pixel 10 Pro showing Magic Cu", "attributesHtml": "<div><strong>class:</strong> article_sentiment</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">label</span>: <span class=\"lx-attr-value\">positive</span>, <span class=\"lx-attr-key\">basis_span</span>: <span class=\"lx-attr-value\">Every device that Google showed today comes with some degree of AI, with its phones getting the vast majority of new features</span>}</div>"}, {"index": 21, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 5674, "endPos": 5680, "beforeText": "d to texts. They will also get a new feature that reduces background noise when using Gemini Live. Oh, and they come in a new silver color, as well.\n\n", "extractionText": "Google", "afterText": " Pixel 10 Pro showing Magic Cue feature\n\nEvery device that Google showed today comes with some degree of AI, with its phones getting the vast majority", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Gemini Live</span>}</div>"}, {"index": 22, "class": "company", "text": "Google", "color": "#C8E6C9", "startPos": 5674, "endPos": 5680, "beforeText": "d to texts. They will also get a new feature that reduces background noise when using Gemini Live. Oh, and they come in a new silver color, as well.\n\n", "extractionText": "Google", "afterText": " Pixel 10 Pro showing Magic Cue feature\n\nEvery device that Google showed today comes with some degree of AI, with its phones getting the vast majority", "attributesHtml": "<div><strong>class:</strong> company</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">Pixel Watch 4</span>}</div>"}, {"index": 23, "class": "news_event", "text": "comes with some degree of AI", "color": "#FEF0C3", "startPos": 5759, "endPos": 5787, "beforeText": " Gemini Live. Oh, and they come in a new silver color, as well.\n\nGoogle Pixel 10 Pro showing Magic Cue feature\n\nEvery device that Google showed today ", "extractionText": "comes with some degree of AI", "afterText": ", with its phones getting the vast majority of new features. That includes a new Magic Cue tool that can make proactive suggestions based on what you\u2019", "attributesHtml": "<div><strong>class:</strong> news_event</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">news_type</span>: <span class=\"lx-attr-value\">product_launch</span>, <span class=\"lx-attr-key\">product_or_tech</span>: <span class=\"lx-attr-value\">AI</span>, <span class=\"lx-attr-key\">parties</span>: <span class=\"lx-attr-value\">Google</span>}</div>"}];
+        let currentIndex = 0;
+        let isPlaying = false;
+        let animationInterval = null;
+        let animationSpeed = 1.0;
+
+        function updateDisplay() {
+          const extraction = extractions[currentIndex];
+          if (!extraction) return;
+
+          document.getElementById('attributesContainer').innerHTML = extraction.attributesHtml;
+          document.getElementById('entityInfo').textContent = (currentIndex + 1) + '/' + extractions.length;
+          document.getElementById('posInfo').textContent = '[' + extraction.startPos + '-' + extraction.endPos + ']';
+          document.getElementById('progressSlider').value = currentIndex;
+
+          const playBtn = document.querySelector('.lx-control-btn');
+          if (playBtn) playBtn.textContent = isPlaying ? '⏸ Pause' : '▶️ Play';
+
+          const prevHighlight = document.querySelector('.lx-text-window .lx-current-highlight');
+          if (prevHighlight) prevHighlight.classList.remove('lx-current-highlight');
+          const currentSpan = document.querySelector('.lx-text-window span[data-idx="' + currentIndex + '"]');
+          if (currentSpan) {
+            currentSpan.classList.add('lx-current-highlight');
+            currentSpan.scrollIntoView({block: 'center', behavior: 'smooth'});
+          }
+        }
+
+        function nextExtraction() {
+          currentIndex = (currentIndex + 1) % extractions.length;
+          updateDisplay();
+        }
+
+        function prevExtraction() {
+          currentIndex = (currentIndex - 1 + extractions.length) % extractions.length;
+          updateDisplay();
+        }
+
+        function jumpToExtraction(index) {
+          currentIndex = parseInt(index);
+          updateDisplay();
+        }
+
+        function playPause() {
+          if (isPlaying) {
+            clearInterval(animationInterval);
+            isPlaying = false;
+          } else {
+            animationInterval = setInterval(nextExtraction, animationSpeed * 1000);
+            isPlaying = true;
+          }
+          updateDisplay();
+        }
+
+        window.playPause = playPause;
+        window.nextExtraction = nextExtraction;
+        window.prevExtraction = prevExtraction;
+        window.jumpToExtraction = jumpToExtraction;
+
+        updateDisplay();
+      })();
+    </script>
